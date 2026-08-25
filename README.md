@@ -1,1 +1,1 @@
-## this is a test README file and my name is jessica
+## this is a test README file and my name is jessica and my friends name is angela
